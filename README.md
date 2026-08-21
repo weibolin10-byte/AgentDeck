@@ -1,8 +1,10 @@
 # AgentDeck
 
-AgentDeck 是一个原生 SwiftUI 的 Agent 卡包原型。用户可以通过自然语言生成卡片、选择工具和权限、调用模型执行任务，并在设备账户中同步数据。
+AgentDeck 是一个原生 SwiftUI 的 Agent 卡包原型。用户可以通过自然语言生成Agent卡片、选择工具和权限、调用模型执行任务，并在设备账户中同步数据。
 
 ##Demo展示
+
+###演示视频
 
 ###Agent卡包
 
