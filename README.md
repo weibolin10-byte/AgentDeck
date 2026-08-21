@@ -4,33 +4,33 @@ AgentDeck 是一个原生 SwiftUI 的 Agent 卡包原型。用户可以通过自
 ##Demo展示
 
 ###Agent卡包
-![AgentDeck 首页](images/IMG_8879.PNG)
+<img src="images/IMG_8879.PNG" alt="AgentDeck 首页" width="320">
 
-![Agent卡片](images/IMG_8880.PNG)
+<img src="images/IMG_8880.PNG" alt="Agent卡片" width="320">
 
 ###定时任务
-![定时Agent](images/IMG_8881.PNG)
+<img src="images/IMG_8881.PNG" alt="定时Agent" width="320">
 
 ###记忆系统
-![长期记忆](images/IMG_8882.PNG)
+<img src="images/IMG_8882.PNG" alt="长期记忆" width="320">
 
-![添加长期记忆](images/IMG_8883.PNG)
+<img src="images/IMG_8883.PNG" alt="添加长期记忆" width="320">
 
 ###创建自己的Agent
-![从模版创建](images/IMG_8884.PNG)
+<img src="images/IMG_8884.PNG" alt="从模版创建" width="320">
 
-![自定义创建](images/IMG_8885.PNG)
+<img src="images/IMG_8885.PNG" alt="自定义创建" width="320">
 
-![自动生成agent设定描述](images/IMG_8886.PNG)
+<img src="images/IMG_8886.PNG" alt="自动生成agent设定描述" width="320">
 
-![添加工具](images/IMG_8887.PNG)
+<img src="images/IMG_8887.PNG" alt="添加工具" width="320">
 
-![创建前测试](images/IMG_8888.PNG)
+<img src="images/IMG_8888.PNG" alt="创建前测试" width="320">
 
 ###运行详情
-![描述需求](images/IMG_8889.PNG)
+<img src="images/IMG_8889.PNG" alt="描述需求" width="320">
 
-![生成结果](images/IMG_8892.PNG)
+<img src="images/IMG_8892.PNG" alt="生成结果" width="320">
 
 ## 当前功能
 
