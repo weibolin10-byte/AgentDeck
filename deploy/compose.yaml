@@ -1,0 +1,49 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: agentdeck
+      POSTGRES_USER: agentdeck
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agentdeck -d agentdeck"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: ../server
+    restart: unless-stopped
+    env_file: ${AGENTDECK_ENV_FILE:-.env.production}
+    environment:
+      DATABASE_URL: postgresql://agentdeck:${POSTGRES_PASSWORD}@postgres:5432/agentdeck
+      APNS_KEY_PATH: /run/secrets/AuthKey.p8
+    volumes:
+      - ./secrets/AuthKey.p8:/run/secrets/AuthKey.p8:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      AGENTDECK_DOMAIN: ${AGENTDECK_DOMAIN}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - api
+
+volumes:
+  postgres-data:
+  caddy-data:
+  caddy-config:

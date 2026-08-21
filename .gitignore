@@ -1,0 +1,16 @@
+.DS_Store
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+!.env.example
+!*.env.example
+server/.env
+server/.env.*
+!server/.env.example
+server/data/
+deploy/.env.production
+deploy/secrets/
+*.p8
+server/node_modules/

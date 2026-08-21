@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* AgentDeckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* AgentDeckApp.swift */; };
+		A10000000000000000000002 /* AgentCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* AgentCard.swift */; };
+		A10000000000000000000003 /* AgentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* AgentStore.swift */; };
+		A10000000000000000000004 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* HomeView.swift */; };
+		A10000000000000000000005 /* AgentCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* AgentCardView.swift */; };
+		A10000000000000000000006 /* CreateAgentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* CreateAgentView.swift */; };
+		A10000000000000000000007 /* AgentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* AgentDetailView.swift */; };
+		A10000000000000000000008 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* Assets.xcassets */; };
+		A10000000000000000000009 /* AgentAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000010 /* AgentAPIClient.swift */; };
+		A10000000000000000000010 /* AgentEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000011 /* AgentEditView.swift */; };
+		A10000000000000000000011 /* AgentRunDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000012 /* AgentRunDetailView.swift */; };
+		A10000000000000000000012 /* CloudAccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000013 /* CloudAccountStore.swift */; };
+		A10000000000000000000013 /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000014 /* AccountView.swift */; };
+		A10000000000000000000014 /* BackgroundRefreshManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000015 /* BackgroundRefreshManager.swift */; };
+		A10000000000000000000015 /* LocalServiceSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000018 /* LocalServiceSettingsView.swift */; };
+		A10000000000000000000016 /* AgentToolExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000019 /* AgentToolExecutor.swift */; };
+		A10000000000000000000017 /* ToolPermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000020 /* ToolPermissionManager.swift */; };
+		A10000000000000000000018 /* ToolPermissionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000021 /* ToolPermissionsView.swift */; };
+		A10000000000000000000019 /* AgentTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000022 /* AgentTimelineView.swift */; };
+		A10000000000000000000020 /* PendingActionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000023 /* PendingActionsView.swift */; };
+		A10000000000000000000021 /* ScheduleEditorSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000024 /* ScheduleEditorSection.swift */; };
+		A10000000000000000000022 /* ScheduleManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000025 /* ScheduleManagementView.swift */; };
+		A10000000000000000000023 /* LocalServiceDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000026 /* LocalServiceDiscovery.swift */; };
+		A10000000000000000000024 /* ToolRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000027 /* ToolRegistry.swift */; };
+		A10000000000000000000025 /* AgentMemory.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000028 /* AgentMemory.swift */; };
+		A10000000000000000000026 /* MemoryCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000029 /* MemoryCenterView.swift */; };
+		A10000000000000000000027 /* FileCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000030 /* FileCenterView.swift */; };
+		A10000000000000000000028 /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000031 /* BackupService.swift */; };
+		A10000000000000000000029 /* DataManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000032 /* DataManagementView.swift */; };
+		A10000000000000000000030 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000033 /* OnboardingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* AgentDeckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentDeckApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* AgentCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentCard.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* AgentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentStore.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* AgentCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentCardView.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* CreateAgentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateAgentView.swift; sourceTree = "<group>"; };
+		B10000000000000000000007 /* AgentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentDetailView.swift; sourceTree = "<group>"; };
+		B10000000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000000000000000000009 /* AgentDeck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AgentDeck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000010 /* AgentAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentAPIClient.swift; sourceTree = "<group>"; };
+		B10000000000000000000011 /* AgentEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentEditView.swift; sourceTree = "<group>"; };
+		B10000000000000000000012 /* AgentRunDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentRunDetailView.swift; sourceTree = "<group>"; };
+		B10000000000000000000013 /* CloudAccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudAccountStore.swift; sourceTree = "<group>"; };
+		B10000000000000000000014 /* AccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountView.swift; sourceTree = "<group>"; };
+		B10000000000000000000015 /* BackgroundRefreshManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundRefreshManager.swift; sourceTree = "<group>"; };
+		B10000000000000000000016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000000000000000000017 /* AgentDeck.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AgentDeck.entitlements; sourceTree = "<group>"; };
+		B10000000000000000000018 /* LocalServiceSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalServiceSettingsView.swift; sourceTree = "<group>"; };
+		B10000000000000000000019 /* AgentToolExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentToolExecutor.swift; sourceTree = "<group>"; };
+		B10000000000000000000020 /* ToolPermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolPermissionManager.swift; sourceTree = "<group>"; };
+		B10000000000000000000021 /* ToolPermissionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolPermissionsView.swift; sourceTree = "<group>"; };
+		B10000000000000000000022 /* AgentTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentTimelineView.swift; sourceTree = "<group>"; };
+		B10000000000000000000023 /* PendingActionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PendingActionsView.swift; sourceTree = "<group>"; };
+		B10000000000000000000024 /* ScheduleEditorSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleEditorSection.swift; sourceTree = "<group>"; };
+		B10000000000000000000025 /* ScheduleManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleManagementView.swift; sourceTree = "<group>"; };
+		B10000000000000000000026 /* LocalServiceDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalServiceDiscovery.swift; sourceTree = "<group>"; };
+		B10000000000000000000027 /* ToolRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolRegistry.swift; sourceTree = "<group>"; };
+		B10000000000000000000028 /* AgentMemory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentMemory.swift; sourceTree = "<group>"; };
+		B10000000000000000000029 /* MemoryCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryCenterView.swift; sourceTree = "<group>"; };
+		B10000000000000000000030 /* FileCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCenterView.swift; sourceTree = "<group>"; };
+		B10000000000000000000031 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupService.swift; sourceTree = "<group>"; };
+		B10000000000000000000032 /* DataManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManagementView.swift; sourceTree = "<group>"; };
+		B10000000000000000000033 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000002 /* AgentDeck */,
+				D10000000000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000000000000000000002 /* AgentDeck */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* AgentDeckApp.swift */,
+				B10000000000000000000016 /* Info.plist */,
+				B10000000000000000000017 /* AgentDeck.entitlements */,
+				D10000000000000000000003 /* Models */,
+				D10000000000000000000004 /* Store */,
+				D10000000000000000000007 /* Networking */,
+				D10000000000000000000005 /* Views */,
+				B10000000000000000000008 /* Assets.xcassets */,
+			);
+			path = AgentDeck;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000002 /* AgentCard.swift */,
+				B10000000000000000000028 /* AgentMemory.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000004 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000003 /* AgentStore.swift */,
+				B10000000000000000000013 /* CloudAccountStore.swift */,
+				B10000000000000000000015 /* BackgroundRefreshManager.swift */,
+				B10000000000000000000019 /* AgentToolExecutor.swift */,
+				B10000000000000000000020 /* ToolPermissionManager.swift */,
+				B10000000000000000000026 /* LocalServiceDiscovery.swift */,
+				B10000000000000000000027 /* ToolRegistry.swift */,
+				B10000000000000000000031 /* BackupService.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000004 /* HomeView.swift */,
+				B10000000000000000000005 /* AgentCardView.swift */,
+				B10000000000000000000006 /* CreateAgentView.swift */,
+				B10000000000000000000007 /* AgentDetailView.swift */,
+				B10000000000000000000011 /* AgentEditView.swift */,
+				B10000000000000000000012 /* AgentRunDetailView.swift */,
+				B10000000000000000000014 /* AccountView.swift */,
+				B10000000000000000000018 /* LocalServiceSettingsView.swift */,
+				B10000000000000000000021 /* ToolPermissionsView.swift */,
+				B10000000000000000000022 /* AgentTimelineView.swift */,
+				B10000000000000000000023 /* PendingActionsView.swift */,
+				B10000000000000000000024 /* ScheduleEditorSection.swift */,
+				B10000000000000000000025 /* ScheduleManagementView.swift */,
+				B10000000000000000000029 /* MemoryCenterView.swift */,
+				B10000000000000000000030 /* FileCenterView.swift */,
+				B10000000000000000000032 /* DataManagementView.swift */,
+				B10000000000000000000033 /* OnboardingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000009 /* AgentDeck.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000007 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000010 /* AgentAPIClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000000000000000000001 /* AgentDeck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000000000000000000002 /* Build configuration list for PBXNativeTarget "AgentDeck" */;
+			buildPhases = (
+				C10000000000000000000002 /* Sources */,
+				C10000000000000000000001 /* Frameworks */,
+				C10000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AgentDeck;
+			productName = AgentDeck;
+			productReference = B10000000000000000000009 /* AgentDeck.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E10000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E10000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = F10000000000000000000001 /* Build configuration list for PBXProject "AgentDeck" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = D10000000000000000000001;
+			productRefGroup = D10000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000000000000000000001 /* AgentDeck */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C10000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000008 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C10000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* AgentDeckApp.swift in Sources */,
+				A10000000000000000000002 /* AgentCard.swift in Sources */,
+				A10000000000000000000003 /* AgentStore.swift in Sources */,
+				A10000000000000000000004 /* HomeView.swift in Sources */,
+				A10000000000000000000005 /* AgentCardView.swift in Sources */,
+				A10000000000000000000006 /* CreateAgentView.swift in Sources */,
+				A10000000000000000000007 /* AgentDetailView.swift in Sources */,
+				A10000000000000000000009 /* AgentAPIClient.swift in Sources */,
+				A10000000000000000000010 /* AgentEditView.swift in Sources */,
+				A10000000000000000000011 /* AgentRunDetailView.swift in Sources */,
+				A10000000000000000000012 /* CloudAccountStore.swift in Sources */,
+				A10000000000000000000013 /* AccountView.swift in Sources */,
+				A10000000000000000000014 /* BackgroundRefreshManager.swift in Sources */,
+				A10000000000000000000015 /* LocalServiceSettingsView.swift in Sources */,
+				A10000000000000000000016 /* AgentToolExecutor.swift in Sources */,
+				A10000000000000000000017 /* ToolPermissionManager.swift in Sources */,
+				A10000000000000000000018 /* ToolPermissionsView.swift in Sources */,
+				A10000000000000000000019 /* AgentTimelineView.swift in Sources */,
+				A10000000000000000000020 /* PendingActionsView.swift in Sources */,
+				A10000000000000000000021 /* ScheduleEditorSection.swift in Sources */,
+				A10000000000000000000022 /* ScheduleManagementView.swift in Sources */,
+				A10000000000000000000023 /* LocalServiceDiscovery.swift in Sources */,
+				A10000000000000000000024 /* ToolRegistry.swift in Sources */,
+				A10000000000000000000025 /* AgentMemory.swift in Sources */,
+				A10000000000000000000026 /* MemoryCenterView.swift in Sources */,
+				A10000000000000000000027 /* FileCenterView.swift in Sources */,
+				A10000000000000000000028 /* BackupService.swift in Sources */,
+				A10000000000000000000029 /* DataManagementView.swift in Sources */,
+				A10000000000000000000030 /* OnboardingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F20000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				AGENT_API_BASE_URL = "http://BerlindeMacBook-Air.local:8787";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F20000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				AGENT_API_BASE_URL = "https://api.example.com";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		F20000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3Q26SL34AU;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AgentDeck/Info.plist;
+				INFOPLIST_KEY_AGENT_API_BASE_URL = "http://127.0.0.1:8787";
+				INFOPLIST_KEY_CFBundleDisplayName = AgentDeck;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSAppTransportSecurity_NSAllowsLocalNetworking = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "AgentDeck connects to your local Agent service during development.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.berlinwei.agentdeck.local;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) LOCAL_DEVICE";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F20000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AgentDeck/AgentDeck.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AgentDeck/Info.plist;
+				INFOPLIST_KEY_AGENT_API_BASE_URL = "http://127.0.0.1:8787";
+				INFOPLIST_KEY_CFBundleDisplayName = AgentDeck;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSAppTransportSecurity_NSAllowsLocalNetworking = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "AgentDeck connects to your local Agent service during development.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.agentdeck.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000000000000000000001 /* Build configuration list for PBXProject "AgentDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F20000000000000000000001 /* Debug */,
+				F20000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000000000000000000002 /* Build configuration list for PBXNativeTarget "AgentDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F20000000000000000000003 /* Debug */,
+				F20000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E10000000000000000000002 /* Project object */;
+}
