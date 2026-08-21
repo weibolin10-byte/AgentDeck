@@ -1,6 +1,36 @@
 # AgentDeck
 
 AgentDeck 是一个原生 SwiftUI 的 Agent 卡包原型。用户可以通过自然语言生成卡片、选择工具和权限、调用模型执行任务，并在设备账户中同步数据。
+##Demo展示
+
+###Agent卡包
+![AgentDeck 首页](images/IMG_8879.png)
+
+![Agent卡片](images/IMG_8880.pn)
+
+###定时任务
+![定时Agent](images/IMG_8881.pn)
+
+###记忆系统
+![长期记忆](images/IMG_8882.pn)
+
+![添加长期记忆](images/IMG_8883.pn)
+
+###创建自己的Agent
+![从模版创建](images/IMG_8884.pn)
+
+![自定义创建](images/IMG_8885.pn)
+
+![自动生成agent设定描述](images/IMG_8886.pn)
+
+![添加工具](images/IMG_8887.pn)
+
+![创建前测试](images/IMG_8888.pn)
+
+###运行详情
+![描述需求](images/IMG_8889.pn)
+
+![生成结果](images/IMG_8892.pn)
 
 ## 当前功能
 
